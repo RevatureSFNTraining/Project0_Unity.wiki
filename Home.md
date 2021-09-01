@@ -2,6 +2,7 @@ Welcome to the Project0_Unity wiki!
 
 ## Meeting Notes:
 ### Week 3
+* [September 1, 2021](https://github.com/RevatureSFNTraining/Project0_Unity/wiki/9-1-2021-Standup)
 * [August 31, 2021](https://github.com/RevatureSFNTraining/Project0_Unity/wiki/Agile-Meeting-8-31-2021)
 * [August 30, 2021](https://github.com/RevatureSFNTraining/Project0_Unity/wiki/8-30-Standup)
 ### Week 2
